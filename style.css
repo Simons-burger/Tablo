@@ -1,1 +1,146 @@
 
+<<<<<<< Updated upstream
+=======
+body {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 1.8rem;
+  color: #1c1b19;
+}
+
+.serif {
+  font-family: "Alegreya", serif;
+}
+
+.lap {
+  padding-left: 4.8rem;
+  padding-right: 4.8rem;
+}
+
+.menu {
+  height: 6.2rem;
+  padding-top: 1.8rem;
+}
+
+.fejlec {
+  height: 26.6rem;
+  padding-top: 0.4rem;
+}
+
+.focim {
+  font-size: 9.2rem;
+  line-height: 8.8rem;
+  margin-bottom: 1.6rem;
+}
+
+.bevezeto {
+  font-size: 2.1rem;
+  line-height: 2.8rem;
+}
+
+.orszag {
+  height: 32rem;
+  padding-top: 1.6rem;
+}
+
+.belyeg {
+  width: 25.6rem;
+  height: 28.8rem;
+  padding: 1.6rem;
+  background-image: url("img/belyeg.svg");
+  background-size: 100% 100%;
+}
+
+.cimer-hatter {
+  height: 19.2rem;
+  padding-top: 2rem;
+}
+
+.cimer {
+  height: 16rem;
+}
+
+.terulet {
+  height: 6.4rem;
+  margin-top: -1px;
+  font-size: 3.4rem;
+}
+
+.barna {
+  background-color: #6b4a2f;
+}
+
+.kek {
+  background-color: #24508f;
+}
+
+.sarga {
+  background-color: #e3b223;
+}
+
+.zold {
+  background-color: #2e4f38;
+}
+
+.orszagnev {
+  margin-top: 1.2rem;
+  font-size: 5.6rem;
+  line-height: 7.6rem;
+}
+
+.zaszlo {
+  height: 3.6rem;
+  margin-left: 1.2rem;
+  border: 1px solid #c4c1b8;
+}
+
+.leiras {
+  font-size: 2.1rem;
+  line-height: 2.9rem;
+}
+
+.adatok {
+  margin-top: 2.4rem;
+  line-height: 2.8rem;
+}
+
+.lablec {
+  height: 6.8rem;
+  padding-top: 2.4rem;
+  font-size: 1.6rem;
+}
+
+@media screen and (max-width: 575px) {
+  html {
+    font-size: 8px;
+  }
+
+  .lap {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  .menu {
+    height: auto;
+    padding-bottom: 1rem;
+  }
+
+  .fejlec {
+    height: auto;
+    padding-bottom: 2.4rem;
+  }
+
+  .focim {
+    font-size: 5.6rem;
+    line-height: 6rem;
+  }
+
+  .orszag {
+    height: auto;
+    padding-bottom: 1.6rem;
+  }
+
+  .lablec {
+    height: auto;
+  }
+}
+>>>>>>> Stashed changes
