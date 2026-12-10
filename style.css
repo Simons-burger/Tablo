@@ -1,1 +1,247 @@
+html {
+  font-size: calc(100vw / 119.1);
+}
 
+body {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 1.8rem;
+  color: #1c1b19;
+}
+
+.serif {
+  font-family: "Alegreya", serif;
+}
+
+.lap {
+  padding-left: 4.8rem;
+  padding-right: 4.8rem;
+}
+
+.menu {
+  height: 6.2rem;
+  padding-top: 1.8rem;
+}
+
+.fejlec {
+  height: 26.6rem;
+  padding-top: 0.4rem;
+}
+
+.focim {
+  font-size: 9.2rem;
+  line-height: 8.8rem;
+  margin-bottom: 1.6rem;
+}
+
+.bevezeto {
+  font-size: 2.1rem;
+  line-height: 2.8rem;
+}
+
+.meret-cim {
+  font-size: 1.6rem;
+}
+
+.abra {
+  position: relative;
+  height: 22.4rem;
+  font-size: 1.6rem;
+  line-height: 2.2rem;
+}
+
+.negyzet {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+}
+
+.vonal {
+  position: absolute;
+  border-top: 1px solid #615e57;
+}
+
+.felirat {
+  position: absolute;
+  left: 21.8rem;
+  margin: 0;
+}
+
+#budapest {
+  width: 20rem;
+  height: 20rem;
+  border: 2px dashed #1c1b19;
+}
+
+#budapest-felirat {
+  position: absolute;
+  left: 0;
+  bottom: 20rem;
+  margin: 0;
+}
+
+#andorra-negyzet {
+  width: 18.9rem;
+  height: 18.9rem;
+}
+
+#andorra-vonal {
+  left: 18.9rem;
+  bottom: 18.9rem;
+  width: 2.3rem;
+}
+
+#andorra-felirat {
+  bottom: 17.8rem;
+}
+
+#liechtenstein-negyzet {
+  width: 11rem;
+  height: 11rem;
+}
+
+#liechtenstein-vonal {
+  left: 11rem;
+  bottom: 11rem;
+  width: 10.2rem;
+}
+
+#liechtenstein-felirat {
+  bottom: 9.9rem;
+}
+
+#san-marino-negyzet {
+  width: 6.8rem;
+  height: 6.8rem;
+}
+
+#san-marino-vonal {
+  left: 6.8rem;
+  bottom: 6.8rem;
+  width: 14.4rem;
+}
+
+#san-marino-felirat {
+  bottom: 5.7rem;
+}
+
+#vatikan-negyzet {
+  width: 0.6rem;
+  height: 0.6rem;
+}
+
+#vatikan-vonal {
+  left: 0.6rem;
+  bottom: 0.6rem;
+  width: 20.6rem;
+}
+
+#vatikan-felirat {
+  bottom: -0.5rem;
+}
+
+.orszag {
+  height: 32rem;
+  padding-top: 1.6rem;
+}
+
+.belyeg {
+  width: 25.6rem;
+  height: 28.8rem;
+  padding: 1.6rem;
+  background-image: url("img/belyeg.svg");
+  background-size: 100% 100%;
+}
+
+.cimer-hatter {
+  height: 19.2rem;
+  padding-top: 2rem;
+}
+
+.cimer {
+  height: 16rem;
+}
+
+.terulet {
+  height: 6.4rem;
+  margin-top: -1px;
+  font-size: 3.4rem;
+}
+
+.barna {
+  background-color: #6b4a2f;
+}
+
+.kek {
+  background-color: #24508f;
+}
+
+.sarga {
+  background-color: #e3b223;
+}
+
+.zold {
+  background-color: #2e4f38;
+}
+
+.orszagnev {
+  margin-top: 1.2rem;
+  font-size: 5.6rem;
+  line-height: 7.6rem;
+}
+
+.zaszlo {
+  height: 3.6rem;
+  margin-left: 1.2rem;
+  border: 1px solid #c4c1b8;
+}
+
+.leiras {
+  font-size: 2.1rem;
+  line-height: 2.9rem;
+}
+
+.adatok {
+  margin-top: 2.4rem;
+  line-height: 2.8rem;
+}
+
+.lablec {
+  height: 6.8rem;
+  padding-top: 2.4rem;
+  font-size: 1.6rem;
+}
+
+@media screen and (max-width: 575px) {
+  html {
+    font-size: 8px;
+  }
+
+  .lap {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  .menu {
+    height: auto;
+    padding-bottom: 1rem;
+  }
+
+  .fejlec {
+    height: auto;
+    padding-bottom: 2.4rem;
+  }
+
+  .focim {
+    font-size: 5.6rem;
+    line-height: 6rem;
+  }
+
+  .orszag {
+    height: auto;
+    padding-bottom: 1.6rem;
+  }
+
+  .lablec {
+    height: auto;
+  }
+}
