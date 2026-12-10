@@ -1,3 +1,3 @@
 # IKT
 
-asd
+EZ a projektmunka a Törpeországokrol szol. 
