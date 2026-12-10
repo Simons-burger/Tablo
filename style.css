@@ -1,7 +1,6 @@
-html {
-  font-size: calc(100vw / 119.1);
-}
 
+<<<<<<< Updated upstream
+=======
 body {
   font-family: "Alegreya Sans", sans-serif;
   font-size: 1.8rem;
@@ -144,3 +143,4 @@ body {
     height: auto;
   }
 }
+>>>>>>> Stashed changes
